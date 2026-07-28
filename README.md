@@ -1,6 +1,6 @@
 # Salvatore della Pizza
 
-![Salvatore della Pizza start screen](images/StartSceneStatic.png)
+![Salvatore della Pizza start screen](Thumbnail.png)
 
 **Salvatore della Pizza** is a pixel-art strategy game developed in Unity 6 by **Porotos Programadores**, with support from AI tools such as Kiro, Codex, and Gemini.
 
@@ -85,7 +85,9 @@ These tools supported documentation, specification writing, technical assistance
 
 ## Repository Information
 
-This repository contains a playable build of **Salvatore della Pizza**. It does not include the complete Unity project or its source code.
+Source project:
+
+https://github.com/joeldominguezn/SalvatoredellaPizzaCode
 
 ## License
 
